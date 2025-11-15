@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    color: #222;
+}
+
+header, footer {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.grid-layout {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.features {
+    display: flex;
+    gap: 1rem;
+}
+
+.card {
+    padding: 1rem;
+    background: #e2e2e2;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+button {
+    padding: .75rem;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
